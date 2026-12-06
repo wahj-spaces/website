@@ -108,3 +108,5 @@ footer .credit{margin-top:10px;font-size:11.5px;line-height:1.7;color:#7f7c6c}
 }
 @media(min-width:1000px){.grid4{grid-template-columns:repeat(4,1fr)}.cat:nth-child(even){grid-template-columns:1.1fr 1fr}.cat:nth-child(even) .cat-hero{order:2}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.contact .addr{display:flex;flex-direction:column;gap:4px;margin:18px 0 6px;font-style:normal;font-size:14.5px;line-height:1.8;color:#cfc8b4}.contact .addr strong{color:#C7A64B;font-size:15px}.foot-addr{margin-top:6px}
