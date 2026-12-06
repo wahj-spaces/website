@@ -1,6 +1,6 @@
 (function(){
 var SECS=[{"slug": "office-furniture", "ar": "الأثاث المكتبي", "en": "Office Furniture"}, {"slug": "sofas-home-furniture", "ar": "الكنب والأثاث المنزلي", "en": "Sofas & Home Furniture"}, {"slug": "dressing-rooms", "ar": "غرف الملابس", "en": "Dressing Rooms"}, {"slug": "carpet-tiles", "ar": "بلاط الموكيت", "en": "Carpet Tiles"}, {"slug": "wall-to-wall-carpet", "ar": "الموكيت", "en": "Wall-to-Wall Carpet"}, {"slug": "rugs-carpets", "ar": "السجاد بجميع أنواعه", "en": "Rugs & Carpets of All Types"}, {"slug": "cut-to-size-carpet", "ar": "سجاد القطع", "en": "Cut-to-Size Carpet"}, {"slug": "vinyl-flooring", "ar": "الفينيل العادي", "en": "Vinyl Flooring"}, {"slug": "medical-vinyl", "ar": "الفينيل الطبي", "en": "Medical Vinyl"}, {"slug": "sports-vinyl", "ar": "الفينيل الرياضي", "en": "Sports Vinyl"}, {"slug": "parquet", "ar": "الباركيه", "en": "Parquet"}, {"slug": "artificial-grass", "ar": "العشب الصناعي", "en": "Artificial Grass"}, {"slug": "wallpaper", "ar": "ورق الجدران", "en": "Wallpaper"}, {"slug": "wall-fabrics", "ar": "الأقمشة الجدارية", "en": "Wall Fabrics"}, {"slug": "pvc-doors", "ar": "أبواب PVC", "en": "PVC Doors"}, {"slug": "interior-decoration", "ar": "الديكورات والتشطيبات الداخلية", "en": "Interior Decoration & Finishing"}],PHONE='966544598981',MAIL='wahjspaces@gmail.com';
-var lang=localStorage.getItem('wl')||'ar';
+var lang='ar';try{lang=localStorage.getItem('wl')||'ar'}catch(e){}
 var T={ar:{need:'يرجى تعبئة الحقول المطلوبة بشكل صحيح.',wa:'فتحنا واتساب ومعه رسالة جاهزة بطلبك. لم يُرسل الطلب بعد، اضغط إرسال داخل واتساب لإكماله.',mail:'فتحنا تطبيق البريد برسالة جاهزة. لم يُرسل الطلب بعد، اضغط إرسال داخل تطبيق البريد.',
  h:'السلام عليكم، أرغب في طلب عرض سعر:',n:'الاسم',p:'الجوال',e:'البريد',c:'المدينة',s:'المنتج/الخدمة',t:'نوع المشروع',a:'المساحة التقريبية',d:'التفاصيل',sub:'طلب عرض سعر - وهج المساحات'},
  en:{need:'Please fill in the required fields correctly.',wa:'WhatsApp opened with your request ready. It has not been sent yet: press send inside WhatsApp to complete it.',mail:'Your email app opened with a ready message. It has not been sent yet: press send inside the email app.',
@@ -8,7 +8,7 @@ var T={ar:{need:'يرجى تعبئة الحقول المطلوبة بشكل صح
 function $(s,r){return (r||document).querySelector(s)}function $$(s,r){return [].slice.call((r||document).querySelectorAll(s))}
 function wa(m){return 'https://wa.me/'+PHONE+'?text='+encodeURIComponent(m)}
 function apply(l){
- lang=l;localStorage.setItem('wl',l);
+ lang=l;try{localStorage.setItem('wl',l)}catch(e){}
  var h=document.documentElement;h.lang=l;h.dir=l==='ar'?'rtl':'ltr';
  $$('[data-en]').forEach(function(e){
   if(e.__ar===undefined)e.__ar=e.tagName==='OPTION'||e.tagName==='TITLE'||true?e.textContent:'';
