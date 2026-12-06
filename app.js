@@ -70,6 +70,6 @@ if(location.search.indexOf('nr')>=0)$$('img[loading=lazy]').forEach(function(i){
 if(location.search.indexOf('nr')>=0){document.documentElement.classList.add('nr');setTimeout(function(){document.documentElement.setAttribute('data-sw',document.documentElement.scrollWidth+'/'+innerWidth)},1500)}
 // reveal
 if('IntersectionObserver' in window&&location.search.indexOf('nr')<0){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});
- $$('.sec,.whyg li,.secg li,.steps4 li,.steps5 li,.cc,.pempty').forEach(function(e){e.classList.add('rv');io.observe(e)})}
+ var rvs=$$('.sec,.whyg li,.secg li,.steps4 li,.steps5 li,.cc,.pempty');rvs.forEach(function(e){e.classList.add('rv');io.observe(e)});setTimeout(function(){rvs.forEach(function(e){e.classList.add('in')})},4000)}
 if(lang==='en'||location.search.indexOf('en')>=0)apply('en');
 })();
